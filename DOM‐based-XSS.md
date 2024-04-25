@@ -38,6 +38,60 @@ To solve this lab, make the "back" link alert document.cookie
 
 
 # DOM XSS in jQuery selector sink using a hashchange event
+
 This lab contains a [DOM-based cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/dom-based) vulnerability on the home page. It uses jQuery's $() selector function to auto-scroll to a given post, whose title is passed via the location.hash property.
 ![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/11d7c365-e4a2-44c7-be28-abf59aa19043)
 
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/e8dc72b8-19e4-4702-abfc-ed9e57793071)
+
+In the Body section, add the following malicious iframe:
+
+<iframe src="https://YOUR-LAB-ID.web-security-academy.net/#" onload="this.src+='<img src=x onerror=print()>'"></iframe>
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/678cbc77-6bac-44ec-bb6d-646c60b74e58)
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/1cffc954-8a53-4ea7-bac9-418aa5549e7c)
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/68f8a25b-7742-40f8-a7d8-8a3aa633475f)
+
+# Reflected XSSinto attribute with angle brackets HTML-encoded
+
+This lab contains a [reflected cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/reflected) vulnerability in the search blog functionality where angle brackets are HTML-encoded. To solve this lab, perform a cross-site scripting attack that injects an attribute and calls the alert function.
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/7371343a-7a4c-4df8-b0d9-078d4a75c899)
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/d7ab4564-a067-4e42-98c3-242265c36aeb)
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/3173860d-3add-40ba-a2d4-ee4e6be8fe9c)
+
+# Stored XSS into anchor href attribute with double quotes HTML-encoded
+
+This lab contains a [reflected cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/reflected) vulnerability in the search query tracking functionality where angle brackets are encoded. The reflection occurs inside a JavaScript string. To solve this lab, perform a cross-site scripting attack that breaks out of the JavaScript string and calls the alert function.
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/ff84d5cb-4e3f-4611-be5e-4bd3eb86d153)
+
+we have posted a fake comment and save the response .if we click on the user name we will be rediected to the url that we specified in the website box.
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/6e31c3c5-8d24-4dcf-b8fd-f129b3adf39e)
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/3c982ece-8357-4338-acb1-b274b8235b66)
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/845fd35c-38d0-42b0-a53c-8c2373b8decc)
+
+# Reflected XSS into a JavaScript string with angle brackets HTML encoded
+This lab contains a [reflected cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/reflected) vulnerability in the search query tracking functionality where angle brackets are encoded. The reflection occurs inside a JavaScript string. To solve this lab, perform a cross-site scripting attack that breaks out of the JavaScript string and calls the alert function.
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/f6e74477-51af-4982-99c2-afd7db7d8aee)
+
+while we enter a alphanumeric value into the search box it considers it as  string which we intent to break.
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/5e76dda1-99f3-48fe-8040-5c7ca9f4f6a3)
+
+following payload to break out of the JavaScript string and inject an alert:
+
+'-alert(1)-'
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/84f608a6-37f7-4c9a-ace6-90956f50cd31)
+
+as we give the js it takes it as script and gets executed
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/da4649b8-108f-4b2a-b1b9-4029dc516860)
