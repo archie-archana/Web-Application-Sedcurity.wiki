@@ -95,3 +95,28 @@ following payload to break out of the JavaScript string and inject an alert:
 as we give the js it takes it as script and gets executed
 
 ![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/da4649b8-108f-4b2a-b1b9-4029dc516860)
+
+
+# DOM XSS in expression with angle brackets and double quotes HTML-encoded
+
+This lab contains a [DOM-based cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/dom-based) vulnerability in a AngularJS expression within the search functionality.
+
+AngularJS is a popular JavaScript library, which scans the contents of HTML nodes containing the ng-app attribute (also known as an AngularJS directive). When a directive is added to the HTML code, you can execute JavaScript expressions within double curly braces. This technique is useful when angle brackets are being encoded.
+
+To solve this lab, perform a cross-site scripting attack that executes an AngularJS expression and calls the alert function.
+
+
+Enter a random alphanumeric string into the search box.
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/21de68c6-0f1b-42fa-a929-e3de1fc34edf)
+
+View the page source and observe that your random string is enclosed in an ng-app directive.
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/24bdc308-1bd8-4b11-8a1c-62da899f6f2f)
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/7ef6f9a2-41d6-4ea6-9a4e-515140a32491)
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/e6b26619-bf67-433a-9d3f-df32e8061274)
+
+![image](https://github.com/archie-archana/Web-Application-Sedcurity/assets/140914702/6701a819-4a74-4433-8177-2752f385321d)
+
+
+
